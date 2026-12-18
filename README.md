@@ -6,7 +6,7 @@ Phiên bản hiện tại: **v2.1.0**, công khai trên GitHub tại `duandigi/S
 
 ## Mô tả
 
-SEO AI Search Optimize là hệ thống skill/agent tối ưu AI Search (GEO/AEO) có bằng chứng: audit readiness, citability, entity SEO, crawler policy, structured data, phân tích Google Search Console và đo mention/citation/recommendation trên Google AI Overviews, ChatGPT Search, Perplexity, Gemini, Copilot.
+SEO AI Search Optimize is an evidence-based skill and multi-agent system for AI Search optimization (GEO/AEO): readiness audits, citability, entity SEO, crawler policy, structured data, Google Search Console analysis, and mention/citation/recommendation measurement across Google AI Overviews, ChatGPT Search, Perplexity, Gemini, and Copilot.
 
 Hệ thống gồm 124 skill (1 master, 12 module, 53 sub-skill, 30 micro skill, 28 agent thực thi/QA độc lập), 10 script kiểm tra chạy local, JSON Schema, template, ví dụ synthetic cài lỗi sẵn và 28 test tự động. Từ khóa chính: SEO AI Search Optimize, tối ưu AI Search, GEO, AEO, AI visibility, citability, entity SEO, Google AI Overviews, ChatGPT Search, Perplexity, Gemini, Copilot, Google Search Console.
 
