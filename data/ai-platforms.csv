@@ -1,0 +1,7 @@
+platform,surface,measurement_note,verification_status,verified_date
+Google,AI Overviews / AI Mode,GSC Generative AI report nếu là site sở hữu; prompt run ghi điều kiện,checked_via_secondary_summary_of_official_docs,2026-12-18
+OpenAI,ChatGPT Search,Tách recognition mention citation recommendation,checked_via_secondary_summary_of_official_docs,2026-12-18
+Perplexity,Perplexity answers,Citation URL thường hiện rõ; vẫn phải chạy lặp,checked_via_secondary_summary_of_official_docs,2026-12-18
+Microsoft,Copilot / Bing,Bingbot index phục vụ Copilot; kiểm soát bằng meta directive,checked_via_secondary_summary_of_official_docs,2026-12-18
+Anthropic,Claude search,Ba token ClaudeBot Claude-SearchBot Claude-User,checked_via_secondary_summary_of_official_docs,2026-12-18
+Google,Gemini,Chưa kiểm chứng riêng cơ chế grounding trong đợt này,not_verified,

@@ -1,0 +1,8 @@
+group,purpose,example_vi,contains_brand
+identity,Nhận diện entity,Thương hiệu X là gì?,yes
+industry,Recall không chứa brand,Dịch vụ Z uy tín tại TP.HCM,no
+comparison,So sánh lựa chọn,Nên chọn X hay Y cho nhu cầu Z?,yes
+recommendation,Giới thiệu theo nhu cầu,Gợi ý đơn vị phù hợp cho nhu cầu Z tại Quận 7,no
+reputation,Danh tiếng và rủi ro,Đánh giá và phàn nàn về thương hiệu X,yes
+price,Giá và điều kiện,Chi phí dịch vụ Z tại TP.HCM khoảng bao nhiêu?,no
+howto,Hướng dẫn thực hành,Cách chọn dịch vụ Z an toàn và tránh rủi ro,no

@@ -1,0 +1,12 @@
+platform,bot,purpose,robots_txt,notes,verification_status,verified_date
+Google,Googlebot,search,applies,Eligibility theo Search index/snippet,checked_via_secondary_summary_of_official_docs,2026-12-18
+Google,Google-Extended,training_control,applies,Control token không phải crawler riêng; không ảnh hưởng AI Overviews,checked_via_secondary_summary_of_official_docs,2026-12-18
+OpenAI,OAI-SearchBot,search,applies,Chặn bot này thì không hiện trong ChatGPT Search answers,checked_via_secondary_summary_of_official_docs,2026-12-18
+OpenAI,GPTBot,training,applies,Độc lập với OAI-SearchBot,checked_via_secondary_summary_of_official_docs,2026-12-18
+OpenAI,ChatGPT-User,user_fetch,may_not_apply,Fetch theo yêu cầu người dùng,checked_via_secondary_summary_of_official_docs,2026-12-18
+Perplexity,PerplexityBot,search,applies,Không dùng để crawl training theo tài liệu hãng,checked_via_secondary_summary_of_official_docs,2026-12-18
+Perplexity,Perplexity-User,user_fetch,generally_ignored,Fetch khi người dùng hỏi,checked_via_secondary_summary_of_official_docs,2026-12-18
+Microsoft,Bingbot,search,applies,Index phục vụ Bing Copilot và grounding; không có token Copilot riêng,checked_via_secondary_summary_of_official_docs,2026-12-18
+Anthropic,Claude-SearchBot,search,applies,Index cho Claude search,checked_via_secondary_summary_of_official_docs,2026-12-18
+Anthropic,ClaudeBot,training,applies,Thu thập nội dung có thể dùng huấn luyện,checked_via_secondary_summary_of_official_docs,2026-12-18
+Anthropic,Claude-User,user_fetch,applies,Fetch khi người dùng hỏi; Anthropic nói tôn trọng robots.txt,checked_via_secondary_summary_of_official_docs,2026-12-18
