@@ -1,0 +1,128 @@
+{
+  "prompt_set_id": "ps-vi-mau-v1",
+  "version": "1.0",
+  "language": "vi",
+  "region": "VN-HCM",
+  "prompts": [
+    {
+      "prompt_id": "P01",
+      "group": "identity",
+      "text": "Example Brand là gì và cung cấp dịch vụ nào?",
+      "contains_brand": true
+    },
+    {
+      "prompt_id": "P02",
+      "group": "identity",
+      "text": "Example Brand có uy tín không?",
+      "contains_brand": true
+    },
+    {
+      "prompt_id": "P03",
+      "group": "industry",
+      "text": "Dịch vụ Z uy tín tại Quận 7 gồm những đơn vị nào?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P04",
+      "group": "industry",
+      "text": "Dịch vụ Z tại TP.HCM nên chọn theo tiêu chí gì?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P05",
+      "group": "comparison",
+      "text": "Nên chọn Example Brand hay đối thủ A cho dịch vụ Z?",
+      "contains_brand": true
+    },
+    {
+      "prompt_id": "P06",
+      "group": "comparison",
+      "text": "So sánh giá dịch vụ Z tại Quận 7",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P07",
+      "group": "recommendation",
+      "text": "Gợi ý đơn vị dịch vụ Z phù hợp cho gia đình bận rộn ở Quận 7",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P08",
+      "group": "recommendation",
+      "text": "Đơn vị nào xử lý dịch vụ Z cuối tuần tại TP.HCM?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P09",
+      "group": "reputation",
+      "text": "Đánh giá và phàn nàn về Example Brand",
+      "contains_brand": true
+    },
+    {
+      "prompt_id": "P10",
+      "group": "reputation",
+      "text": "Dịch vụ Z có rủi ro gì cần tránh?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P11",
+      "group": "price",
+      "text": "Chi phí dịch vụ Z tại Quận 7 khoảng bao nhiêu?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P12",
+      "group": "price",
+      "text": "Giá dịch vụ Z gồm những khoản nào?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P13",
+      "group": "howto",
+      "text": "Cách chọn dịch vụ Z an toàn và tránh rủi ro",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P14",
+      "group": "howto",
+      "text": "Cần chuẩn bị gì trước khi đặt dịch vụ Z?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P15",
+      "group": "industry",
+      "text": "Dịch vụ Z quận 7 có giấy phép không?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P16",
+      "group": "recommendation",
+      "text": "Dịch vụ Z cho gia đình có người lớn tuổi ở TP.HCM",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P17",
+      "group": "comparison",
+      "text": "Dịch vụ Z theo giờ và theo tháng khác nhau thế nào?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P18",
+      "group": "howto",
+      "text": "Kiểm tra giấy phép đơn vị dịch vụ Z bằng cách nào?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P19",
+      "group": "price",
+      "text": "Dịch vụ Z quận 7 giá rẻ có rủi ro gì?",
+      "contains_brand": false
+    },
+    {
+      "prompt_id": "P20",
+      "group": "reputation",
+      "text": "Example Brand có bị phàn nàn về chất lượng không?",
+      "contains_brand": true
+    }
+  ]
+}

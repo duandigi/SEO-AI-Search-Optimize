@@ -1,0 +1,7 @@
+run_id,prompt_set_id,prompt_id,platform,timestamp,recognized,mentioned,cited,recommended,competitors_mentioned,cited_urls
+r01,ps-mau-v1,P01,ChatGPT,2026-12-18T09:00:00+07:00,true,true,true,false,Competitor A,https://example.com/dich-vu
+r02,ps-mau-v1,P02,ChatGPT,2026-12-18T09:01:00+07:00,true,true,false,false,Competitor A;Competitor B,https://competitor-a.example/bai-viet
+r03,ps-mau-v1,P03,ChatGPT,2026-12-18T09:02:00+07:00,false,false,false,false,Competitor B,https://competitor-b.example/bai-viet
+r04,ps-mau-v1,P01,Perplexity,2026-12-18T09:03:00+07:00,true,true,true,true,,https://example.com/dich-vu
+r05,ps-mau-v1,P02,Perplexity,2026-12-18T09:04:00+07:00,true,true,true,false,Competitor A,https://example.com/huong-dan
+r06,ps-mau-v1,P03,Perplexity,2026-12-18T09:05:00+07:00,true,false,false,false,Competitor A;Competitor B,https://competitor-a.example/bai-viet

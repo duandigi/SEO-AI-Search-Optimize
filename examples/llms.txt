@@ -1,0 +1,12 @@
+# Example Brand
+
+> Example Brand cung cấp dịch vụ ví dụ tại TP.HCM. File synthetic dùng để kiểm tra validator.
+
+## Dịch vụ
+
+- [Dịch vụ ví dụ](https://example.com/dich-vu): Mô tả dịch vụ, khu vực phục vụ và điều kiện áp dụng.
+- [Giới thiệu](https://example.com/gioi-thieu): Thông tin entity, đội ngũ và liên hệ chính thức.
+
+## Optional
+
+- [Bài viết hướng dẫn](https://example.com/huong-dan): Hướng dẫn chọn dịch vụ an toàn cho gia đình.
